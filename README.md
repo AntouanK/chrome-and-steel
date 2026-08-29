@@ -56,17 +56,19 @@ Every file below (except `colors.toml` and the backgrounds) is generated directl
 ## Installation
 
 ```bash
-omarchy theme install https://github.com/<you>/chrome-and-steel.git
+omarchy theme install https://github.com/AntouanK/chrome-and-steel.git
 ```
 
 or manually:
 
 ```bash
-git clone https://github.com/<you>/chrome-and-steel.git ~/.config/omarchy/themes/chrome-and-steel
+git clone https://github.com/AntouanK/chrome-and-steel.git ~/.config/omarchy/themes/chrome-and-steel
 omarchy theme set "Chrome and Steel"
 ```
 
 ## Acknowledgements
+
+This theme's format and structure follows the pattern set by [mattbbia](https://github.com/mattbbia)'s Omarchy theme collection (painter- and photographer-inspired palettes, curated wallpaper galleries, colors.toml as the single source of truth).
 
 All four photographs are from Wikimedia Commons, cropped from wider car-show photographs to isolate the chrome detail work. Original photographers credited on each file's Commons page; used here under their stated CC licenses.
 
