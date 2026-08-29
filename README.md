@@ -12,14 +12,14 @@ The palette follows the photographs literally — pull the five or six colors th
 
 ## Wallpaper Gallery
 
-Four photographs of preserved and restored cars, cropped down to the chrome, from car shows and collections around the world, all CC-licensed on Wikimedia Commons:
+Four photographs of preserved and restored cars, cropped down to the chrome, from car shows and collections around the world, all CC-licensed on Wikimedia Commons. Images are WebP for quality-per-byte:
 
 | Preview | Detail |
 | --- | --- |
-| ![Cadillac Tailfins](backgrounds/Cadillac%20Tailfins%201959.jpg) | 1959 Cadillac tailfin, candy-apple red |
-| ![Cadillac Series 62 Grille](backgrounds/Cadillac%20Series%2062%20Grille%201950.jpg) | 1950 Cadillac Series 62 grille and bumper |
-| ![Ford Thunderbird Grille](backgrounds/Ford%20Thunderbird%20Grille%201955.jpg) | 1955 Ford Thunderbird grille and headlight |
-| ![Chevrolet Bel Air Grille](backgrounds/Chevrolet%20Bel%20Air%20Grille%201957.jpg) | 1957 Chevrolet Bel Air Nomad grille and whitewall |
+| ![Cadillac Tailfins](backgrounds/Cadillac%20Tailfins%201959.webp) | 1959 Cadillac tailfin, candy-apple red |
+| ![Cadillac Series 62 Grille](backgrounds/Cadillac%20Series%2062%20Grille%201950.webp) | 1950 Cadillac Series 62 grille and bumper |
+| ![Ford Thunderbird Grille](backgrounds/Ford%20Thunderbird%20Grille%201955.webp) | 1955 Ford Thunderbird grille and headlight |
+| ![Chevrolet Bel Air Grille](backgrounds/Chevrolet%20Bel%20Air%20Grille%201957.webp) | 1957 Chevrolet Bel Air Nomad grille and whitewall |
 
 ## Color Palette
 
